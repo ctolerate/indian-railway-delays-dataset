@@ -21,8 +21,7 @@ It includes details such as train name, route, scheduled time, delay duration, a
 ## Author
 Created by **Aryan Khandelwal**
 
-Pond Profile: [https://pond.network/profile/aryan-khandelwal](https://pond.network/profile/aryan-khandelwal)
-
+Pond Profile: https://cryptopond.xyz/developer/fdc1a153-6b5f-11f0-a1f3-024775222cc3
 ---
 
 Support **$IACS**
